@@ -1,0 +1,6 @@
+<<<<<<< HEAD
+Min Bal : 2000
+=======
+Min Bal : 5000
+>>>>>>> feature-updated-bal
+min bal : 1000
